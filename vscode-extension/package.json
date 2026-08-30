@@ -1,0 +1,41 @@
+{
+  "name": "genshen-linnea-skin",
+  "displayName": "莉奈娅动态皮肤（原神）",
+  "description": "原神莉奈娅动态皮肤：点击播放大招中文语音与爆发动画，三张壁纸可切换，胶囊右键一键卸载。适用于 VSCode 与 Trae-IDE。",
+  "version": "1.0.0",
+  "publisher": "wp666",
+  "icon": "icon.png",
+  "engines": {
+    "vscode": "^1.75.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "keywords": [
+    "genshin",
+    "linnea",
+    "原神",
+    "莉奈娅",
+    "skin"
+  ],
+  "license": "SEE LICENSE IN LICENSE.txt",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/WPH666-py/Genshen-Linnea-Skin"
+  },
+  "main": "./extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "linneaSkin.show",
+        "title": "莉奈娅皮肤：显示",
+        "icon": "$(sparkle)"
+      },
+      {
+        "command": "linneaSkin.uninstall",
+        "title": "莉奈娅皮肤：一键卸载",
+        "icon": "$(trash)"
+      }
+    ]
+  }
+}
